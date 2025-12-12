@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Royal Restaurant</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <span>Royal Restaurant</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="cart.html" class="nav-link cart-link"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Our Menu</h1>
+        <p>Explore our delicious food offerings</p>
+    </section>
+
+    <!-- Menu Categories -->
+    <div class="container">
+        <div class="menu-container">
+            <!-- Category Navigation -->
+            <div class="category-nav">
+                <button class="category-btn active" onclick="showCategory('south-indian')">South Indian</button>
+                <button class="category-btn" onclick="showCategory('north-indian')">North Indian</button>
+                <button class="category-btn" onclick="showCategory('chinese')">Chinese</button>
+                <button class="category-btn" onclick="showCategory('desserts')">Desserts</button>
+                <button class="category-btn" onclick="showCategory('beverages')">Beverages</button>
+                <button class="category-btn" onclick="showCategory('fast-food')">Fast Food</button>
+            </div>
+
+            <!-- South Indian Category -->
+            <div id="south-indian" class="category-content active">
+                <h2 class="category-title">South Indian Delights</h2>
+                <div class="menu-grid">
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <ellipse cx="100" cy="100" rx="50" ry="55" fill="#DEB887"/>
+                                <path d="M 60 80 Q 80 60 100 60 Q 120 60 140 80" fill="#8B4513"/>
+                                <circle cx="90" cy="100" r="5" fill="#FFD700"/>
+                                <circle cx="110" cy="100" r="5" fill="#FFD700"/>
+                            </svg>
+                        </div>
+                        <h3>Masala Dosa</h3>
+                        <p>Crispy rice crepe with potato filling</p>
+                        <div class="food-footer">
+                            <span class="price">₹149</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Masala Dosa', 149)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="100" r="55" fill="#FFE4B5"/>
+                                <circle cx="70" cy="80" r="8" fill="#DAA520"/>
+                                <circle cx="130" cy="80" r="8" fill="#DAA520"/>
+                                <path d="M 60 110 Q 100 130 140 110" stroke="#8B4513" fill="none" stroke-width="3"/>
+                            </svg>
+                        </div>
+                        <h3>Idli Sambar</h3>
+                        <p>Soft steamed rice cakes with lentil stew</p>
+                        <div class="food-footer">
+                            <span class="price">₹99</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Idli Sambar', 99)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="40" y="70" width="120" height="60" fill="#CD853F" rx="8"/>
+                                <circle cx="70" cy="100" r="6" fill="#FFD700"/>
+                                <circle cx="100" cy="100" r="6" fill="#FFD700"/>
+                                <circle cx="130" cy="100" r="6" fill="#FFD700"/>
+                            </svg>
+                        </div>
+                        <h3>Vada</h3>
+                        <p>Crispy fried lentil donuts</p>
+                        <div class="food-footer">
+                            <span class="price">₹79</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Vada', 79)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="50" y="60" width="100" height="80" fill="#8B7355"/>
+                                <line x1="70" y1="70" x2="70" y2="130" stroke="#F5F5DC" stroke-width="3"/>
+                                <line x1="100" y1="70" x2="100" y2="130" stroke="#F5F5DC" stroke-width="3"/>
+                                <line x1="130" y1="70" x2="130" y2="130" stroke="#F5F5DC" stroke-width="3"/>
+                            </svg>
+                        </div>
+                        <h3>Uttapam</h3>
+                        <p>Thick pancake with vegetables</p>
+                        <div class="food-footer">
+                            <span class="price">₹119</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Uttapam', 119)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <ellipse cx="100" cy="100" rx="48" ry="52" fill="#D2691E"/>
+                                <circle cx="85" cy="85" r="8" fill="#FFD700"/>
+                                <circle cx="115" cy="85" r="8" fill="#FFD700"/>
+                                <path d="M 70 110 Q 100 125 130 110" stroke="#000" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Pesarattu</h3>
+                        <p>Green gram crepes</p>
+                        <div class="food-footer">
+                            <span class="price">₹129</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Pesarattu', 129)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="50" y="75" width="100" height="50" fill="#DAA520"/>
+                                <ellipse cx="100" cy="75" rx="50" ry="15" fill="#FFE4B5"/>
+                                <path d="M 70 100 L 75 125 L 125 125 L 130 100" fill="#DAA520"/>
+                            </svg>
+                        </div>
+                        <h3>Appam</h3>
+                        <p>Fluffy rice pancakes</p>
+                        <div class="food-footer">
+                            <span class="price">₹139</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Appam', 139)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- North Indian Category -->
+            <div id="north-indian" class="category-content">
+                <h2 class="category-title">North Indian Cuisine</h2>
+                <div class="menu-grid">
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="100" r="60" fill="#FF6B35"/>
+                                <circle cx="85" cy="90" r="10" fill="#FFD700"/>
+                                <circle cx="115" cy="90" r="10" fill="#FFD700"/>
+                            </svg>
+                        </div>
+                        <h3>Butter Chicken</h3>
+                        <p>Tender chicken in creamy tomato sauce</p>
+                        <div class="food-footer">
+                            <span class="price">₹299</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Butter Chicken', 299)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="50" y="70" width="100" height="60" fill="#8B4513"/>
+                                <rect x="60" y="80" width="80" height="10" fill="#D2B48C"/>
+                                <circle cx="90" cy="105" r="8" fill="#90EE90"/>
+                                <circle cx="110" cy="105" r="8" fill="#90EE90"/>
+                            </svg>
+                        </div>
+                        <h3>Biryani</h3>
+                        <p>Fragrant basmati rice with spiced meat</p>
+                        <div class="food-footer">
+                            <span class="price">₹249</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Biryani', 249)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="100" r="50" fill="#FFD700"/>
+                                <circle cx="75" cy="80" r="8" fill="#000"/>
+                                <circle cx="125" cy="80" r="8" fill="#000"/>
+                                <path d="M 80 110 Q 100 120 120 110" stroke="#000" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Paneer Tikka</h3>
+                        <p>Grilled paneer cheese with spices</p>
+                        <div class="food-footer">
+                            <span class="price">₹199</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Paneer Tikka', 199)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="40" y="50" width="120" height="100" fill="#FF6347" rx="10"/>
+                                <circle cx="70" cy="90" r="8" fill="#FFF"/>
+                                <circle cx="100" cy="90" r="8" fill="#FFF"/>
+                                <circle cx="130" cy="90" r="8" fill="#FFF"/>
+                                <rect x="50" y="130" width="100" height="8" fill="#228B22"/>
+                            </svg>
+                        </div>
+                        <h3>Tandoori Chicken</h3>
+                        <p>Marinated chicken cooked in clay oven</p>
+                        <div class="food-footer">
+                            <span class="price">₹279</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Tandoori Chicken', 279)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="100" r="55" fill="#FFD700"/>
+                                <path d="M 60 100 Q 100 130 140 100" fill="#FFA500"/>
+                                <circle cx="85" cy="90" r="6" fill="#000"/>
+                                <circle cx="115" cy="90" r="6" fill="#000"/>
+                            </svg>
+                        </div>
+                        <h3>Rogan Josh</h3>
+                        <p>Lamb in aromatic curry</p>
+                        <div class="food-footer">
+                            <span class="price">₹329</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Rogan Josh', 329)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="50" y="50" width="100" height="100" fill="#D2B48C" rx="10"/>
+                                <circle cx="80" cy="80" r="8" fill="#8B4513"/>
+                                <circle cx="120" cy="80" r="8" fill="#8B4513"/>
+                                <path d="M 70 110 Q 100 125 130 110" stroke="#8B4513" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Naan</h3>
+                        <p>Traditional flatbread baked in clay oven</p>
+                        <div class="food-footer">
+                            <span class="price">₹49</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Naan', 49)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chinese Category -->
+            <div id="chinese" class="category-content">
+                <h2 class="category-title">Chinese Favorites</h2>
+                <div class="menu-grid">
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="50" y="60" width="100" height="80" fill="#A0522D" rx="5"/>
+                                <rect x="60" y="70" width="15" height="60" fill="#8B0000"/>
+                                <rect x="125" y="70" width="15" height="60" fill="#8B0000"/>
+                                <circle cx="100" cy="130" r="12" fill="#90EE90"/>
+                            </svg>
+                        </div>
+                        <h3>Hakka Noodles</h3>
+                        <p>Stir-fried noodles with vegetables</p>
+                        <div class="food-footer">
+                            <span class="price">₹179</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Hakka Noodles', 179)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="100" r="50" fill="#FFF8DC"/>
+                                <circle cx="70" cy="80" r="12" fill="#FFD700"/>
+                                <circle cx="100" cy="75" r="12" fill="#FFD700"/>
+                                <circle cx="130" cy="80" r="12" fill="#FFD700"/>
+                                <circle cx="85" cy="120" r="10" fill="#8B4513"/>
+                                <circle cx="115" cy="120" r="10" fill="#8B4513"/>
+                            </svg>
+                        </div>
+                        <h3>Fried Rice</h3>
+                        <p>Egg fried rice with vegetables</p>
+                        <div class="food-footer">
+                            <span class="price">₹169</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Fried Rice', 169)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="100" r="48" fill="#FF6347"/>
+                                <circle cx="80" cy="90" r="10" fill="#FFD700"/>
+                                <circle cx="120" cy="90" r="10" fill="#FFD700"/>
+                                <path d="M 75 120 Q 100 130 125 120" stroke="#000" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Chilli Chicken</h3>
+                        <p>Crispy chicken in spicy sauce</p>
+                        <div class="food-footer">
+                            <span class="price">₹229</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Chilli Chicken', 229)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="105" r="55" fill="#FFE4B5"/>
+                                <path d="M 50 100 L 150 100" stroke="#8B4513" stroke-width="3"/>
+                                <path d="M 70 120 Q 100 135 130 120" fill="#DEB887"/>
+                                <circle cx="85" cy="85" r="6" fill="#000"/>
+                                <circle cx="115" cy="85" r="6" fill="#000"/>
+                            </svg>
+                        </div>
+                        <h3>Spring Rolls</h3>
+                        <p>Crispy spring rolls with sauce</p>
+                        <div class="food-footer">
+                            <span class="price">₹129</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Spring Rolls', 129)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="45" y="65" width="110" height="70" fill="#D2B48C" rx="8"/>
+                                <circle cx="70" cy="90" r="8" fill="#90EE90"/>
+                                <circle cx="100" cy="90" r="8" fill="#90EE90"/>
+                                <circle cx="130" cy="90" r="8" fill="#90EE90"/>
+                                <path d="M 60 115 L 140 115" stroke="#8B4513" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Manchurian</h3>
+                        <p>Vegetable or chicken manchurian</p>
+                        <div class="food-footer">
+                            <span class="price">₹189</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Manchurian', 189)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <ellipse cx="100" cy="110" rx="45" ry="40" fill="#FFE4B5"/>
+                                <path d="M 60 90 Q 100 60 140 90" fill="#D2691E"/>
+                                <circle cx="85" cy="120" r="6" fill="#90EE90"/>
+                                <circle cx="115" cy="120" r="6" fill="#90EE90"/>
+                            </svg>
+                        </div>
+                        <h3>Vegetable Soup</h3>
+                        <p>Hot vegetable soup</p>
+                        <div class="food-footer">
+                            <span class="price">₹99</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Vegetable Soup', 99)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts Category -->
+            <div id="desserts" class="category-content">
+                <h2 class="category-title">Sweet Desserts</h2>
+                <div class="menu-grid">
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="95" r="45" fill="#8B4513"/>
+                                <ellipse cx="100" cy="95" rx="40" ry="35" fill="#D2691E"/>
+                                <circle cx="80" cy="80" r="8" fill="#FFD700"/>
+                                <circle cx="120" cy="80" r="8" fill="#FFD700"/>
+                                <path d="M 70 110 Q 100 125 130 110" stroke="#FFF" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Gulab Jamun</h3>
+                        <p>Soft dough balls in sugar syrup</p>
+                        <div class="food-footer">
+                            <span class="price">₹119</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Gulab Jamun', 119)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="50" y="60" width="100" height="80" fill="#FFE4B5"/>
+                                <path d="M 60 75 L 140 75" stroke="#DAA520" stroke-width="3"/>
+                                <path d="M 60 95 L 140 95" stroke="#DAA520" stroke-width="3"/>
+                                <path d="M 60 115 L 140 115" stroke="#DAA520" stroke-width="3"/>
+                            </svg>
+                        </div>
+                        <h3>Kheer</h3>
+                        <p>Rice pudding with nuts and cardamom</p>
+                        <div class="food-footer">
+                            <span class="price">₹99</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Kheer', 99)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <ellipse cx="100" cy="100" rx="50" ry="55" fill="#FF69B4"/>
+                                <circle cx="75" cy="75" r="10" fill="#FFD700"/>
+                                <circle cx="125" cy="75" r="10" fill="#FFD700"/>
+                                <path d="M 70 120 Q 100 135 130 120" stroke="#FF1493" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Jalebi</h3>
+                        <p>Crispy and sweet spiral dessert</p>
+                        <div class="food-footer">
+                            <span class="price">₹89</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Jalebi', 89)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="100" r="55" fill="#F0E68C"/>
+                                <circle cx="75" cy="80" r="10" fill="#DAA520"/>
+                                <circle cx="125" cy="80" r="10" fill="#DAA520"/>
+                                <ellipse cx="100" cy="125" rx="35" ry="20" fill="#D2691E"/>
+                            </svg>
+                        </div>
+                        <h3>Rasmalai</h3>
+                        <p>Soft cheese balls in cardamom cream</p>
+                        <div class="food-footer">
+                            <span class="price">₹139</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Rasmalai', 139)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="40" y="50" width="120" height="90" fill="#8B4513" rx="10"/>
+                                <rect x="50" y="60" width="100" height="10" fill="#D2691E"/>
+                                <rect x="50" y="80" width="100" height="10" fill="#D2691E"/>
+                                <rect x="50" y="100" width="100" height="10" fill="#D2691E"/>
+                            </svg>
+                        </div>
+                        <h3>Laddu</h3>
+                        <p>Sweet round balls made with ghee</p>
+                        <div class="food-footer">
+                            <span class="price">₹109</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Laddu', 109)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="50" y="70" width="100" height="60" fill="#FFB6C1" rx="8"/>
+                                <circle cx="70" cy="100" r="8" fill="#FF69B4"/>
+                                <circle cx="100" cy="100" r="8" fill="#FF69B4"/>
+                                <circle cx="130" cy="100" r="8" fill="#FF69B4"/>
+                            </svg>
+                        </div>
+                        <h3>Barfi</h3>
+                        <p>Creamy milk fudge with nuts</p>
+                        <div class="food-footer">
+                            <span class="price">₹129</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Barfi', 129)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beverages Category -->
+            <div id="beverages" class="category-content">
+                <h2 class="category-title">Refreshing Beverages</h2>
+                <div class="menu-grid">
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <path d="M 60 50 L 70 150 L 130 150 L 140 50 Z" fill="#FFFACD"/>
+                                <rect x="65" y="45" width="70" height="10" fill="#8B4513"/>
+                                <circle cx="85" cy="90" r="6" fill="#90EE90"/>
+                                <circle cx="115" cy="110" r="6" fill="#90EE90"/>
+                            </svg>
+                        </div>
+                        <h3>Mango Lassi</h3>
+                        <p>Yogurt drink with mango and cardamom</p>
+                        <div class="food-footer">
+                            <span class="price">₹79</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Mango Lassi', 79)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <path d="M 65 50 L 75 150 L 125 150 L 135 50 Z" fill="#FF6347"/>
+                                <rect x="70" y="45" width="60" height="10" fill="#8B4513"/>
+                                <circle cx="90" cy="95" r="7" fill="#FFF"/>
+                                <circle cx="110" cy="115" r="7" fill="#FFF"/>
+                            </svg>
+                        </div>
+                        <h3>Tomato Juice</h3>
+                        <p>Fresh tomato juice with spices</p>
+                        <div class="food-footer">
+                            <span class="price">₹69</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Tomato Juice', 69)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <path d="M 60 50 L 70 150 L 130 150 L 140 50 Z" fill="#FFE4B5"/>
+                                <rect x="65" y="45" width="70" height="10" fill="#8B4513"/>
+                                <circle cx="85" cy="85" r="6" fill="#FF6347"/>
+                                <circle cx="115" cy="105" r="6" fill="#FF6347"/>
+                            </svg>
+                        </div>
+                        <h3>Sweet Lime Juice</h3>
+                        <p>Fresh sweet lime juice</p>
+                        <div class="food-footer">
+                            <span class="price">₹59</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Sweet Lime Juice', 59)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <path d="M 62 50 L 72 150 L 128 150 L 138 50 Z" fill="#8B008B"/>
+                                <rect x="67" y="45" width="66" height="10" fill="#8B4513"/>
+                                <circle cx="88" cy="92" r="6" fill="#FFD700"/>
+                                <circle cx="112" cy="112" r="6" fill="#FFD700"/>
+                            </svg>
+                        </div>
+                        <h3>Grape Juice</h3>
+                        <p>Fresh grape juice</p>
+                        <div class="food-footer">
+                            <span class="price">₹69</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Grape Juice', 69)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <path d="M 58 50 L 68 150 L 132 150 L 142 50 Z" fill="#FFD700"/>
+                                <rect x="63" y="45" width="74" height="10" fill="#8B4513"/>
+                                <circle cx="82" cy="88" r="6" fill="#FF6347"/>
+                                <circle cx="118" cy="118" r="6" fill="#FF6347"/>
+                            </svg>
+                        </div>
+                        <h3>Orange Juice</h3>
+                        <p>Fresh orange juice</p>
+                        <div class="food-footer">
+                            <span class="price">₹79</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Orange Juice', 79)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <path d="M 64 50 L 74 150 L 126 150 L 136 50 Z" fill="#98FB98"/>
+                                <rect x="69" y="45" width="62" height="10" fill="#8B4513"/>
+                                <circle cx="90" cy="100" r="6" fill="#006400"/>
+                                <circle cx="110" cy="115" r="6" fill="#006400"/>
+                            </svg>
+                        </div>
+                        <h3>Sugarcane Juice</h3>
+                        <p>Fresh sugarcane juice</p>
+                        <div class="food-footer">
+                            <span class="price">₹49</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Sugarcane Juice', 49)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fast Food Category -->
+            <div id="fast-food" class="category-content">
+                <h2 class="category-title">Fast Food</h2>
+                <div class="menu-grid">
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="50" y="60" width="100" height="80" fill="#8B4513"/>
+                                <rect x="60" y="70" width="80" height="15" fill="#D2691E"/>
+                                <rect x="60" y="90" width="80" height="15" fill="#FF6347"/>
+                                <rect x="60" y="110" width="80" height="10" fill="#90EE90"/>
+                            </svg>
+                        </div>
+                        <h3>Burger</h3>
+                        <p>Classic burger with beef patty</p>
+                        <div class="food-footer">
+                            <span class="price">₹149</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Burger', 149)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <g transform="translate(50, 70)">
+                                    <rect x="0" y="0" width="100" height="60" fill="#FFD700"/>
+                                    <circle cx="20" cy="20" r="8" fill="#FF6347"/>
+                                    <circle cx="50" cy="20" r="8" fill="#FF6347"/>
+                                    <circle cx="80" cy="20" r="8" fill="#FF6347"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <h3>French Fries</h3>
+                        <p>Crispy golden fries</p>
+                        <div class="food-footer">
+                            <span class="price">₹79</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('French Fries', 79)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <ellipse cx="100" cy="100" rx="48" ry="52" fill="#8B4513"/>
+                                <circle cx="85" cy="85" r="10" fill="#FFD700"/>
+                                <circle cx="115" cy="85" r="10" fill="#FFD700"/>
+                                <path d="M 70 115 Q 100 130 130 115" stroke="#FFF" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Fried Chicken</h3>
+                        <p>Crispy golden fried chicken</p>
+                        <div class="food-footer">
+                            <span class="price">₹179</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Fried Chicken', 179)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="45" y="50" width="110" height="100" fill="#FF6347" rx="10"/>
+                                <circle cx="70" cy="80" r="8" fill="#FFD700"/>
+                                <circle cx="100" cy="75" r="8" fill="#FFD700"/>
+                                <circle cx="130" cy="80" r="8" fill="#FFD700"/>
+                                <rect x="55" y="130" width="90" height="8" fill="#90EE90"/>
+                            </svg>
+                        </div>
+                        <h3>Pizza</h3>
+                        <p>Cheese and vegetable pizza</p>
+                        <div class="food-footer">
+                            <span class="price">₹199</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Pizza', 199)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <rect x="50" y="70" width="100" height="60" fill="#FFD700" rx="8"/>
+                                <circle cx="75" cy="100" r="10" fill="#FF6347"/>
+                                <circle cx="100" cy="100" r="10" fill="#FF6347"/>
+                                <circle cx="125" cy="100" r="10" fill="#FF6347"/>
+                            </svg>
+                        </div>
+                        <h3>Hot Dog</h3>
+                        <p>Grilled sausage in bun</p>
+                        <div class="food-footer">
+                            <span class="price">₹129</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Hot Dog', 129)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <rect width="200" height="200" fill="#f0f0f0"/>
+                                <circle cx="100" cy="100" r="50" fill="#D2B48C"/>
+                                <ellipse cx="100" cy="100" rx="40" ry="35" fill="#C19A6B"/>
+                                <circle cx="80" cy="85" r="8" fill="#8B0000"/>
+                                <circle cx="120" cy="85" r="8" fill="#8B0000"/>
+                                <path d="M 70 115 Q 100 130 130 115" stroke="#654321" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Wrap</h3>
+                        <p>Chicken or vegetable wrap</p>
+                        <div class="food-footer">
+                            <span class="price">₹139</span>
+                            <button class="btn btn-small btn-add-cart" onclick="addToCart('Wrap', 139)"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>Royal Restaurant serves the finest Indian cuisine with authentic flavors and premium quality ingredients.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Phone: +91 9876543210</p>
+                    <p>Email: info@royalrestaurant.com</p>
+                    <p>Address: 123 Food Street, Restaurant City</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Royal Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
